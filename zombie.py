@@ -42,6 +42,8 @@ class Zombie:
                 self.y -= 50
             else:
                 game_world.remove_object(self)
+        if group == 'zombie:boy':
+            quit()
 
     def get_bb(self):
         return self.x - 100*self.size, self.y - 100*self.size, self.x + 100*self.size, self.y + 100*self.size
