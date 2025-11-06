@@ -167,6 +167,9 @@ class Boy:
     def handle_collision(self,group, other):
         if group == 'boy:ball':
             self.ball_count += 1
+        if group == 'zombie:boy':
+            quit()
+
 
     def handle_event(self, event):
         self.state_machine.handle_state_event(('INPUT', event))
